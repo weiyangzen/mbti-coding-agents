@@ -2,7 +2,7 @@
 /*
   JS version of minimax_clone_snowy.py
   - Reads audio_path and voice_id from ./voiceclone.config.json
-  - Credentials priority: env (MINIMAX_GROUP_ID/MINIMAX_API_KEY) > ~/.claude/tts.config.json > ./voiceclone.config.json
+  - Credentials priority: env (MINIMAX_GROUP_ID/MINIMAX_API_KEY) > ./voiceclone.config.json
   - Uploads audio, then clones a voice with voice_id
   - Requires Node.js 18+ (global fetch/FormData)
 */
@@ -13,7 +13,6 @@ import os from 'node:os';
 import path from 'node:path';
 
 const PROJECT_CONFIG = path.resolve(process.cwd(), 'voiceclone.config.json');
-const CRED_FILE = path.join(os.homedir(), '.claude', 'tts.config.json');
 
 function mask(s) {
   if (!s) return '';
@@ -47,14 +46,6 @@ async function loadConfigAndCreds() {
   let group_id = process.env.MINIMAX_GROUP_ID || '';
   let api_key = process.env.MINIMAX_API_KEY || '';
 
-  // Then ~/.claude/tts.config.json
-  if (!group_id || !api_key) {
-    const credJson = await readJSONIfExists(CRED_FILE);
-    const fromCred = pickCredentialFrom(credJson);
-    group_id = group_id || fromCred.group_id || '';
-    api_key = api_key || fromCred.api_key || '';
-  }
-
   // Then project config
   if (!group_id || !api_key) {
     const fromCfg = pickCredentialFrom(cfg);
@@ -63,7 +54,7 @@ async function loadConfigAndCreds() {
   }
 
   if (!group_id || !api_key) {
-    throw new Error('Missing credentials. Please set env MINIMAX_GROUP_ID/MINIMAX_API_KEY, or provide ~/.claude/tts.config.json, or fill them in voiceclone.config.json');
+    throw new Error('Missing credentials. Please set env MINIMAX_GROUP_ID/MINIMAX_API_KEY, or fill them in voiceclone.config.json');
   }
 
   if (!audio_path) {

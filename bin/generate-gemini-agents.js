@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 
 // Source and target directories
-const sourceDir = path.join(process.cwd(), 'claude', 'agents');
+const sourceDir = path.join(process.cwd(), 'agents');
 const targetDir = path.join(process.cwd(), 'gemini-cli', 'agents');
 
 // Ensure target directory exists
@@ -14,7 +14,7 @@ if (!fs.existsSync(targetDir)) {
 
 // Check if source directory exists
 if (!fs.existsSync(sourceDir)) {
-  console.error('❌ Source directory claude/agents/ not found');
+  console.error('❌ Source directory agents/ not found');
   process.exit(1);
 }
 
@@ -24,7 +24,7 @@ const mdFiles = fs.readdirSync(sourceDir)
   .sort();
 
 if (mdFiles.length === 0) {
-  console.error('❌ No .md files found in claude/agents/');
+  console.error('❌ No .md files found in agents/');
   process.exit(1);
 }
 

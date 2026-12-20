@@ -39,7 +39,6 @@ cd mbti-coding-agents
 npm run install
 ```
 
-> New: Optional Claude-TTS (MiniMax + Gemini) can be installed during `npm run install` by selecting the "Claude TTS" option. It reads config from `~/.claude/tts.config.json` and speaks summaries using the default voice Sweet_Girl_2.
 
 ### Key Features
 - 🎯 **Dynamic Team Selection**: Intelligent `/squad` command for optimal project planning
@@ -78,7 +77,6 @@ cd mbti-coding-agents
 npm run install
 ```
 
-> 新增：在执行 `npm run install` 时选择“Claude TTS”开关可一并安装。配置文件位于 `~/.claude/tts.config.json`，默认音色 `Sweet_Girl_2`，由 Gemini 概要后通过 MiniMax 合成与播放。
 
 ### 核心功能
 - 🎯 **动态团队选择**：为最佳项目规划提供智能 `/squad` 命令
@@ -116,7 +114,6 @@ git clone https://github.com/weiyangzen/mbti-coding-agents.git
 cd mbti-coding-agents
 npm run install
 ```
-> 新機能：`npm run install` 実行時に「Claude TTS」を選択すると同時にインストールできます。設定は `~/.claude/tts.config.json`（既定ボイス `Sweet_Girl_2`）。Gemini で要約後、MiniMax で音声合成して再生します。
 
 ### 主要機能
 - 🎯 **動的チーム選択**：最適なプロジェクト計画のためのインテリジェント `/squad` コマンド
@@ -155,7 +152,7 @@ cd mbti-coding-agents
 npm run install
 ```
 
-> Novo: Ao executar `npm run install`, selecione a opção "Claude TTS" para instalar junto. As configurações ficam em `~/.claude/tts.config.json`, voz padrão `Sweet_Girl_2`. O resumo é feito pelo Gemini e a síntese pela MiniMax.
+> Novo: Ao executar `npm run install`, selecione a opção "Claude TTS" para instalar junto. As configurações ficam em `./voiceclone.config.json`, voz padrão `Sweet_Girl_2`. O resumo é feito pelo Gemini e a síntese pela MiniMax.
 
 
 ### Recursos Principais
@@ -193,7 +190,7 @@ cd mbti-coding-agents
 npm run install
 ```
 
-> Nouveau : Pendant `npm run install`, sélectionnez l’option « Claude TTS » pour l’installer. Le fichier de configuration est `~/.claude/tts.config.json`, voix par défaut `Sweet_Girl_2`. Résumé via Gemini, synthèse via MiniMax.
+> Nouveau : Pendant `npm run install`, sélectionnez l’option « Claude TTS » pour l’installer. Le fichier de configuration est `./voiceclone.config.json`, voix par défaut `Sweet_Girl_2`. Résumé via Gemini, synthèse via MiniMax.
 
 ### Fonctionnalités Clés
 - 🎯 **Sélection Dynamique d'Équipe**: Commande intelligente `/squad` pour une planification optimale de projet
@@ -234,7 +231,7 @@ cd mbti-coding-agents
 npm run install
 ```
 
-> Neu: Während `npm run install` kann die Option „Claude TTS“ ausgewählt werden. Konfiguration unter `~/.claude/tts.config.json`, Standardstimme `Sweet_Girl_2`. Zusammenfassung via Gemini, Sprachsynthese via MiniMax.
+> Neu: Während `npm run install` kann die Option „Claude TTS“ ausgewählt werden. Konfiguration unter `./voiceclone.config.json`, Standardstimme `Sweet_Girl_2`. Zusammenfassung via Gemini, Sprachsynthese via MiniMax.
 
 ### Hauptfunktionen
 - 🎯 **Dynamische Teamauswahl**: Intelligenter `/squad` Befehl für optimale Projektplanung
@@ -272,7 +269,7 @@ cd mbti-coding-agents
 npm run install
 ```
 
-> 새로운 기능: `npm run install` 실행 시 "Claude TTS" 옵션을 선택하여 함께 설치할 수 있습니다. 설정 파일은 `~/.claude/tts.config.json`이며, 기본 음색은 `Sweet_Girl_2` 입니다. Gemini 요약 후 MiniMax로 합성하여 재생합니다.
+> 새로운 기능: `npm run install` 실행 시 "Claude TTS" 옵션을 선택하여 함께 설치할 수 있습니다. 설정 파일은 `./voiceclone.config.json`이며, 기본 음색은 `Sweet_Girl_2` 입니다. Gemini 요약 후 MiniMax로 합성하여 재생합니다.
 
 ### 주요 기능
 - 🎯 **동적 팀 선택**: 최적의 프로젝트 계획을 위한 지능형 `/squad` 명령
@@ -311,7 +308,7 @@ cd mbti-coding-agents
 npm run install
 ```
 
-> جديد: عند تشغيل `npm run install`، يمكنك اختيار خيار "Claude TTS" لتثبيته. ملف الإعدادات في `~/.claude/tts.config.json`، والصوت الافتراضي `Sweet_Girl_2`. يتم التلخيص عبر Gemini ثم التخليق عبر MiniMax.
+> جديد: عند تشغيل `npm run install`، يمكنك اختيار خيار "Claude TTS" لتثبيته. ملف الإعدادات في `./voiceclone.config.json`، والصوت الافتراضي `Sweet_Girl_2`. يتم التلخيص عبر Gemini ثم التخليق عبر MiniMax.
 
 ### الميزات الرئيسية
 - 🎯 **اختيار فريق ديناميكي**: أمر ذكي `/squad` لتخطيط مشروع أمثل
@@ -343,3 +340,6 @@ npm run install
 For detailed installation instructions, usage examples, and comprehensive agent descriptions, please refer to the individual language-specific README files or visit our documentation.
 
 **Repository:** [https://github.com/weiyangzen/mbti-coding-agents](https://github.com/weiyangzen/mbti-coding-agents)
+## License
+
+MIT + No Claude (`MITNC-1.0`, `LicenseRef-MITNC-1.0`). See [`LICENSE`](LICENSE).

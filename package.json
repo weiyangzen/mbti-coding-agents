@@ -1,7 +1,7 @@
 {
   "name": "mbti-coding-agents",
   "version": "1.0.0",
-  "description": "16 specialized AI coding agents based on MBTI personality types for Claude Code",
+  "description": "16 specialized AI coding agents based on MBTI personality types for Gemini CLI",
   "main": "index.js",
   "bin": {
     "mbti-agents": "./bin/install.js"
@@ -9,20 +9,18 @@
   "scripts": {
     "install": "node bin/install.js",
     "uninstall": "node bin/uninstall.js",
-    "install-tts": "node bin/install-tts.js",
-    "uninstall-tts": "node bin/uninstall-tts.js",
     "generate-gemini": "node bin/generate-gemini-agents.js",
     "test-squad": "node test-squad-command.js"
   },
   "keywords": [
-    "claude-code",
     "agents",
     "mbti",
     "ai",
-    "coding-assistant"
+    "coding-assistant",
+    "gemini-cli"
   ],
   "author": "",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "engines": {
     "node": ">=14.0.0"
   },
