@@ -2,7 +2,6 @@
 node_modules/
 
 # Local development files
-.claude/settings.local.json
 
 # OS generated files
 *.DS_Store
@@ -17,7 +16,6 @@ Thumbs.db
 .vscode/
 .idea/
 .kiro/
-.claude/
 docs
 
 # Logs
